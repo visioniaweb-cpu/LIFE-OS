@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080811">
+  <meta name="description" content="LIFE OS - Seu centro de organização pessoal">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>LIFE OS | Seu centro de comando</title>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>LIFE <span>OS</span></h1>
+      <p>SEU CENTRO DE COMANDO</p>
+      <nav>
+        <button data-page="dashboard">Dashboard</button>
+        <button data-page="routine">Minha rotina</button>
+        <button data-page="work">Trabalho</button>
+        <button data-page="home">Minha casa</button>
+        <button data-page="finance">Financeiro</button>
+        <button data-page="studies">Estudos</button>
+        <button data-page="goals">Minhas metas</button>
+        <button data-page="ph">Assistente PH</button>
+      </nav>
+    </aside>
+
+    <main>
+      <header>
+        <span>MEU ESPAÇO PESSOAL</span>
+        <span id="clock">--:--</span>
+      </header>
+
+      <section id="dashboard">
+        <p>SEU DIA COMEÇA AQUI</p>
+        <h2>Bem-vindo ao LIFE OS.</h2>
+        <p>Organize sua vida. Evolua todos os dias.</p>
+
+        <div class="cards">
+          <article>
+            <h3>Minha rotina</h3>
+            <p>Organize seus horários.</p>
+          </article>
+          <article>
+            <h3>Minhas tarefas</h3>
+            <p>Acompanhe suas responsabilidades.</p>
+          </article>
+          <article>
+            <h3>Meu progresso</h3>
+            <p>Acompanhe suas conquistas.</p>
+          </article>
+          <article>
+            <h3>Assistente PH</h3>
+            <p>Seu assistente pessoal.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
